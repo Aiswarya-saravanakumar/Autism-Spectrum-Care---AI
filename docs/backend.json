@@ -1,0 +1,40 @@
+
+{
+  "entities": {
+    "CommunicationSession": {
+      "title": "Communication Session",
+      "description": "Logs of communication attempts and interactive sessions with the AI avatar.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "mode": { "type": "string", "enum": ["repetition", "conversation"] },
+        "attempts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "word": { "type": "string" },
+              "expectedPhrase": { "type": "string" },
+              "spokenText": { "type": "string" },
+              "isCorrect": { "type": "boolean" },
+              "accuracyScore": { "type": "number" },
+              "feedback": { "type": "string" }
+            }
+          }
+        },
+        "duration": { "type": "number", "description": "Session duration in seconds" }
+      },
+      "required": ["userId", "timestamp", "mode"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com", "password"]
+  },
+  "firestore": {
+    "/communication_sessions/{sessionId}": {
+      "schema": "#/backend/entities/CommunicationSession",
+      "description": "Secure storage for communication progress and session history."
+    }
+  }
+}

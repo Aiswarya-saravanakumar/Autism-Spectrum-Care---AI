@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "eat-icon",
+      "description": "Eating food icon",
+      "imageUrl": "https://images.unsplash.com/photo-1550322855-15128e6b0464?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlYXQlMjBmb29kfGVufDB8fHx8MTc3MjExMDQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eat food"
+    },
+    {
+      "id": "drink-icon",
+      "description": "Drinking water icon",
+      "imageUrl": "https://images.unsplash.com/photo-1624948465121-96e87ae34a87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkcmluayUyMHdhdGVyfGVufDB8fHx8MTc3MjExMDQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drink water"
+    },
+    {
+      "id": "angry-icon",
+      "description": "Angry face icon",
+      "imageUrl": "https://images.unsplash.com/photo-1653142732993-5af16437135a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbmdyeSUyMGZhY2V8ZW58MHx8fHwxNzcyMTEwNDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "angry face"
+    },
+    {
+      "id": "happy-icon",
+      "description": "Happy face icon",
+      "imageUrl": "https://images.unsplash.com/photo-1579600161224-cac5a2971069?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXBweSUyMGZhY2V8ZW58MHx8fHwxNzcyMTA2OTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy face"
+    },
+    {
+      "id": "toilet-icon",
+      "description": "Toilet icon",
+      "imageUrl": "https://images.unsplash.com/photo-1646592491720-ad2a252215c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0b2lsZXQlMjByb29tfGVufDB8fHx8MTc3MjExMDQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "toilet room"
+    },
+    {
+      "id": "help-icon",
+      "description": "Helping hand icon",
+      "imageUrl": "https://images.unsplash.com/photo-1700911761955-67b6f2b06029?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWxwJTIwc3VwcG9ydHxlbnwwfHx8fDE3NzIxMTA0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "help support"
+    },
+    {
+      "id": "hero-dashboard",
+      "description": "Calm abstract hero image",
+      "imageUrl": "https://images.unsplash.com/photo-1717733812723-543792d9e74e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYWxtJTIwbmF0dXJlfGVufDB8fHx8MTc3MjA1MzAyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calm nature"
+    }
+  ]
+}
